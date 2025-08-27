@@ -1,0 +1,43 @@
+[
+  {
+    "subject": "CS101",
+    "credit_hours": 3.0,
+    "final_percentage": 87.12,
+    "grade": "A",
+    "grade_point": 4.0,
+    "activities": [
+      {
+        "name": "QUIZ",
+        "weightage": 15.0,
+        "total": 40.0,
+        "obtained": 37.0,
+        "percentage": 92.5,
+        "score": 13.875
+      },
+      {
+        "name": "GDB",
+        "weightage": 5.0,
+        "total": 5.0,
+        "obtained": 3.75,
+        "percentage": 75.0,
+        "score": 3.75
+      },
+      {
+        "name": "Mid Term",
+        "weightage": 20.0,
+        "total": 40.0,
+        "obtained": 34.0,
+        "percentage": 85.0,
+        "score": 17.0
+      },
+      {
+        "name": "final Term",
+        "weightage": 60.0,
+        "total": 80.0,
+        "obtained": 70.0,
+        "percentage": 87.5,
+        "score": 52.5
+      }
+    ]
+  }
+]
